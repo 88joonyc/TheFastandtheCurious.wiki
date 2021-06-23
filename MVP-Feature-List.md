@@ -1,5 +1,5 @@
 # MVP Feature List
-FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
+TheFastandtheCurious, a Quora clone, is a website for users to share comments and posts about their favorite fast cars/motorcycles, while giving tips on how to survive them.
 
 # 1. New account creation, login, log out, and guest/demo login
 * Users can sign up, log in, log out and browse.
