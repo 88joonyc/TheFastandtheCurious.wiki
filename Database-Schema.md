@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## users
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -12,7 +12,7 @@ password      | varchar       | not null
 
 * index/ref?
 
-## Posts
+## posts
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -26,7 +26,7 @@ userId        | int           | not null
 
 * index/ref?
 
-## Comments 
+## comments 
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -37,7 +37,7 @@ commentLikes  | int           | not null
 
 * index/ref?
 
-## Tags
+## tags
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
@@ -47,15 +47,23 @@ postId        | int           | not null
 
 * index/ref?
 
-## Likes
+## commentLikes
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
-Content Cell  | Content Cell  | Content Cell
-Content Cell  | Content Cell  | Content Cell
-Content Cell  | Content Cell  | Content Cell
-Content Cell  | Content Cell  | Content Cell
-Content Cell  | Content Cell  | Content Cell
-Content Cell  | Content Cell  | Content Cell
+id            | int           | not null, primary key
+userId        | int           | not null
+commentId     | int           | not null
+
+
+* index/ref?
+
+## postLikes
+
+ Column Name  |   Data Type   |    Details 
+------------- | ------------- | -------------
+id            | int           | not null, primary key
+userId        | int           | not null
+commentId     | int           | not null
 
 * index/ref?
