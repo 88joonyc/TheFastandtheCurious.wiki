@@ -19,9 +19,9 @@ id            | int           | not null, primary key
 description   | text          | not null
 image         | varchar       | 
 postLikes     | int           | 
-tagsId        | tagsId        | not null
-commentsId    | commentId     | 
-userId        | userId        | not null
+tagsId        | varchar       | not null
+commentsId    | int           | 
+userId        | int           | not null
 
 ## Comments 
 
