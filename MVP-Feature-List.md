@@ -53,6 +53,4 @@ Logged out users are directed to the login page.
 Clone this wiki locally
 https://github.com/jborja-one/TheFastandtheCurious
 
-Scorecard
-https://docs.google.com/spreadsheets/d/1DpRwfNhh_EVJsor5Ck3PfWx-QeN4jODw/edit#gid=610474014
 
