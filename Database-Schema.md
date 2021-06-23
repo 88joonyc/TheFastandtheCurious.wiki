@@ -10,6 +10,7 @@ user_name     | varchar       | not null, unique
 email         | varchar       | not null, unique
 password      | varchar       | not null
 
+* index/ref?
 
 ## Posts
 
@@ -23,6 +24,8 @@ tagsId        | varchar       | not null
 commentsId    | int           | 
 userId        | int           | not null
 
+* index/ref?
+
 ## Comments 
 
  Column Name  |   Data Type   |    Details 
@@ -32,6 +35,7 @@ description   | varchar       | not null
 userId        | int           | not null
 commentLikes  | int           | not null
 
+* index/ref?
 
 ## Tags
 
@@ -40,6 +44,8 @@ commentLikes  | int           | not null
 id            | int           | not null, primary key
 name          | varchar       | not null 
 postId        | int           | not null
+
+* index/ref?
 
 ## Likes
 
@@ -51,3 +57,5 @@ Content Cell  | Content Cell  | Content Cell
 Content Cell  | Content Cell  | Content Cell
 Content Cell  | Content Cell  | Content Cell
 Content Cell  | Content Cell  | Content Cell
+
+* index/ref?
