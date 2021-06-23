@@ -24,9 +24,9 @@ tagsId        | varchar       | not null
 commentsId    | int           | 
 userId        | int           | not null
 
-* tagsId references Tags Table
-* commentsId references Comments Table
-* userId references User Table
+* `tagsId` references Tags Table
+* `commentsId` references Comments Table
+* `userId` references User Table
 
 ## comments 
 
@@ -37,7 +37,7 @@ description   | varchar       | not null
 userId        | int           | not null
 commentLikes  | int           | not null
 
-* userId references User Table
+* `userId` references User Table
 
 ## tags
 
@@ -47,7 +47,7 @@ id            | int           | not null, primary key
 name          | varchar       | not null 
 postId        | int           | not null
 
-* postId references Posts Table
+* `postId` references Posts Table
 
 ## commentLikes
 
@@ -58,8 +58,8 @@ userId        | int           | not null
 commentId     | int           | not null
 
 
-* userId references User Table
-* commentId references Comments Table
+* `userId` references User Table
+* `commentId` references Comments Table
 
 ## postLikes
 
@@ -69,5 +69,5 @@ id            | int           | not null, primary key
 userId        | int           | not null
 commentId     | int           | not null
 
-* userId references User Table
-* commentId references Comments Table
+* `userId` references User Table
+* `commentId` references Comments Table
