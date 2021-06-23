@@ -4,7 +4,7 @@
 
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
-Content Cell  | Content Cell  | Content Cell
+id  | int  | not null, primary key
 Content Cell  | Content Cell  | Content Cell
 Content Cell  | Content Cell  | Content Cell
 Content Cell  | Content Cell  | Content Cell
