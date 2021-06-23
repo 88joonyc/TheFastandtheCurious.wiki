@@ -15,5 +15,5 @@ TheFastandtheCurious, a [Quora](http://www.quora.com/ "Named link title") clone,
 ## [API Documentation](https://github.com/88joonyc/TheFastandtheCurious/wiki/API-Documentation "Named link title") 
 > API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Frontend Routes](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+## [Frontend Routes](https://github.com/88joonyc/TheFastandtheCurious/wiki/Frontend-Routes "Named link title") 
 > Routes that return an HTML page that the user can interact with
