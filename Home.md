@@ -3,13 +3,17 @@ This is an example based off of [Quora](http://www.quora.com/ "Named link title"
 
 TheFastandtheCurious, a [Quora](http://www.quora.com/ "Named link title") clone, is a social media application that allows users to publicly share short snippets of text and images that can be viewed, commented and liked by other users.
 
-## [Feature List](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title")##
-List of features needed for the minimum viable product, MVP
+## [Feature List](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title")
+> List of features needed for the minimum viable product, MVP
 
 ## [User Stories](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+> List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+> Schema of the PostgresQL database
 
 ## [API Documentation](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+> API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Frontend Routes](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+> Routes that return an HTML page that the user can interact with
