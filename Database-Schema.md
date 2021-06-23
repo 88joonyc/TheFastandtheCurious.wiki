@@ -10,7 +10,7 @@ user_name     | varchar       | not null, unique
 email         | varchar       | not null, unique
 password      | varchar       | not null
 
-* UNIQUE index on [user_name, email]
+* UNIQUE index on [`user_name`, `email`]
 
 ## posts
 
