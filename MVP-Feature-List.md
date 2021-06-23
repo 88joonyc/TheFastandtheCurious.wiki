@@ -5,8 +5,8 @@ TheFastandtheCurious, a Quora clone, is a website for users to share comments an
 * Users can sign up, log in, log out and browse.
 * Users can't use certain features without logging in (create posts, like, comment).
 * If not logged in while interacting with a feature, and message will pop recommending them to either login or create an account.
-Logged-in users are directed to the home page.
-Logged out users are directed to the login page.
+* Logged-in users are directed to the home page.
+* Logged out users are directed to the login page.
 
 
 # 2. Hosting on Heroku
