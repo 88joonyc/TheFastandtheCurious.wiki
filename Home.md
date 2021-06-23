@@ -6,10 +6,10 @@ TheFastandtheCurious, a [Quora](http://www.quora.com/ "Named link title") clone,
 ## [Feature List](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title")
 > List of features needed for the minimum viable product, MVP
 
-## [User Stories](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+## [User Stories](https://github.com/88joonyc/TheFastandtheCurious/wiki/User-Stories "Named link title") 
 > List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
+## [Database Schema](https://github.com/88joonyc/TheFastandtheCurious/wiki/Database-Schema "Named link title") 
 > Schema of the PostgresQL database
 
 ## [API Documentation](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title") 
