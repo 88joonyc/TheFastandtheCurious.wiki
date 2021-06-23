@@ -46,11 +46,3 @@ Logged out users are directed to the login page.
 * Users can search for other users to view all of their posts.
 * *Bonus* / Likes
 
-
-
-
-
-Clone this wiki locally
-https://github.com/jborja-one/TheFastandtheCurious
-
-
