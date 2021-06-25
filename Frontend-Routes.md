@@ -15,7 +15,7 @@ This page displays ten most recent posts and their likes. This page also display
 * DELETE /posts/:id/likes
 
 
-# /posts
+# /posts/new
 This page displays a form in which a logged in user can create a new post. This page will also display a navigation bar with a homepage button and logout button.
 * POST /posts
 
