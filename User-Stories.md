@@ -52,7 +52,7 @@ Logged in or not
 * Users will have the ability to search for posts by tags predetermined by the website and ability to search by users
 * Users will have the ability to create additional tags
 
-### tags/topics
+### Tags/Topics
 Posts get clumped into Topics
 * Tags will more specific
 * Users will be able to add tags to their posts created
