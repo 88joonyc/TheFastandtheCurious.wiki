@@ -21,7 +21,6 @@ description   | text          | not null
 image         | varchar       | 
 postLikes     | int           | 
 tagsId        | varchar       | not null
-commentsId    | int           | 
 userId        | int           | not null
 
 * `tagsId` references `tags` Table
@@ -45,6 +44,16 @@ commentLikes  | int           | not null
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
 name          | varchar       | not null 
+userId        | int           | not null
+
+* `postId` references `posts` Table
+
+## manyTags
+
+ Column Name  |   Data Type   |    Details 
+------------- | ------------- | -------------
+id            | int           | not null, primary key
+userId        | varchar       | not null 
 postId        | int           | not null
 
 * `postId` references `posts` Table
