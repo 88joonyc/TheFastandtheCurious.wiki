@@ -35,6 +35,7 @@ id            | int           | not null, primary key
 description   | varchar       | not null
 userId        | int           | not null
 commentLikes  | int           | not null
+postId        | int           | not null
 
 * `userId` references `users` Table
 
@@ -57,6 +58,7 @@ userId        | varchar       | not null
 postId        | int           | not null
 
 * `postId` references `posts` Table
+* `userId` references `users` Table
 
 ## commentLikes
 
