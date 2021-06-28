@@ -5,8 +5,8 @@
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
-full_name     | varchar       | not null
-user_name     | varchar       | not null, unique
+fullName      | varchar       | not null
+userName     | varchar       | not null, unique
 email         | varchar       | not null, unique
 password      | varchar       | not null
 
