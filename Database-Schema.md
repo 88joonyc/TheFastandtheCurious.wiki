@@ -45,7 +45,6 @@ postId        | int           | not null
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
 name          | varchar       | not null 
-userId        | int           | not null
 
 * `postId` references `posts` Table
 
@@ -54,11 +53,11 @@ userId        | int           | not null
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
-userId        | varchar       | not null 
+tagId         | varchar       | not null 
 postId        | int           | not null
 
 * `postId` references `posts` Table
-* `userId` references `users` Table
+* `tagId` references `users` Table
 
 ## commentLikes
 
