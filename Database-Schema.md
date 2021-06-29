@@ -45,6 +45,7 @@ postId        | int           | not null
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
 name          | varchar       | not null 
+postId        | int           | not null 
 
 * `postId` references `posts` Table
 
