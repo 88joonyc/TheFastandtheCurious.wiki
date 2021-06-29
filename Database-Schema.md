@@ -43,7 +43,7 @@ postId        | int           | not null
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
-name          | varchar       | not null 
+name          | varchar       | not null, unique 
 
 * `postId` references `posts` Table
 
@@ -52,7 +52,7 @@ name          | varchar       | not null
  Column Name  |   Data Type   |    Details 
 ------------- | ------------- | -------------
 id            | int           | not null, primary key
-tagId         | varchar       | not null 
+tagId         | int           | not null 
 postId        | int           | not null
 
 * `postId` references `posts` Table
