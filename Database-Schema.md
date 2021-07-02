@@ -58,25 +58,3 @@ postId        | int           | not null
 * `postId` references `posts` Table
 * `tagId` references `users` Table
 
-## commentLikes
-
- Column Name  |   Data Type   |    Details 
-------------- | ------------- | -------------
-id            | int           | not null, primary key
-userId        | int           | not null
-commentId     | int           | not null
-
-
-* `userId` references `users` Table
-* `commentId` references `comments` Table
-
-## postLikes
-
- Column Name  |   Data Type   |    Details 
-------------- | ------------- | -------------
-id            | int           | not null, primary key
-userId        | int           | not null
-commentId     | int           | not null
-
-* `userId` references `users` Table
-* `commentId` references `comments` Table
