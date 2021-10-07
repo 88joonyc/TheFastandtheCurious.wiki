@@ -1,5 +1,5 @@
 # Welcome to the TheFastandtheCurious wiki!
-This is an example based off of [Quora](http://www.quora.com/ "Named link title") 
+This web app is based on the popular website [Quora](http://www.quora.com/ "Named link title") 
 
 TheFastandtheCurious, a [Quora](http://www.quora.com/ "Named link title") clone, is a social media application that allows users to publicly share short snippets of text and images that can be viewed, commented and liked by other users.
 
@@ -10,7 +10,7 @@ TheFastandtheCurious, a [Quora](http://www.quora.com/ "Named link title") clone,
 > List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/88joonyc/TheFastandtheCurious/wiki/Database-Schema "Named link title") 
-> Schema of the PostgresQL database
+> Schema of the PostgreSQL database
 
 ## [API Documentation](https://github.com/88joonyc/TheFastandtheCurious/wiki/API-Documentation "Named link title") 
 > API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
